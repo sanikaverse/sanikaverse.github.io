@@ -4,173 +4,198 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SANIKAVERSE | Sanika Porwal</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+
+<title>Sanika Porwal | Creative Portfolio</title>
+<meta name="description" content="Sanika Porwal — Creative Designer, Visual Storyteller and Digital Marketing Professional.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --plum:#28132D;
-  --deep:#1D0D22;
+  --bg:#211229;
+  --bg2:#2D1934;
   --gold:#C69A55;
-  --cream:#F5E8D7;
-  --pink:#D99DAF;
-  --muted:#D5C2CB;
+  --cream:#F5EBDD;
+  --pink:#DCA7B5;
+  --muted:#C8BAC9;
+  --line:rgba(198,154,85,.35);
 }
 
-* {margin:0;padding:0;box-sizing:border-box;}
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
 
 html {scroll-behavior:smooth;}
 
 body {
-  background:var(--plum);
+  background:var(--bg);
   color:var(--cream);
   font-family:'Manrope',sans-serif;
   overflow-x:hidden;
 }
 
-a {color:inherit;text-decoration:none;}
+a {
+  text-decoration:none;
+  color:inherit;
+}
 
 nav {
-  height:85px;
+  height:84px;
   padding:0 7%;
   display:flex;
   align-items:center;
   justify-content:space-between;
-  border-bottom:1px solid #80603F;
-  background:rgba(29,13,34,.96);
+  border-bottom:1px solid var(--line);
+  background:var(--bg);
   position:sticky;
   top:0;
-  z-index:20;
+  z-index:100;
 }
 
 .logo {
-  font-family:'Cormorant Garamond',serif;
   color:var(--gold);
+  font-family:'Cormorant Garamond',serif;
   font-size:29px;
   letter-spacing:3px;
 }
 
-.logo span {font-size:23px;margin-right:9px;}
+.logo span {
+  margin-right:10px;
+}
 
-.nav-links {display:flex;gap:32px;}
+.nav-links {
+  display:flex;
+  gap:30px;
+}
 
 .nav-links a {
   font-size:12px;
+  color:var(--cream);
   transition:.3s;
 }
 
-.nav-links a:hover {color:var(--gold);}
+.nav-links a:hover {
+  color:var(--gold);
+}
+
+/* HERO */
 
 .hero {
-  min-height:720px;
-  position:relative;
+  min-height:680px;
   display:grid;
-  grid-template-columns:53% 47%;
+  grid-template-columns:1.15fr .85fr;
   align-items:center;
-  padding:55px 8% 65px;
-  background:
-    radial-gradient(ellipse at 80% 45%,#663A4C 0%,transparent 48%),
-    linear-gradient(110deg,var(--deep),var(--plum));
+  padding:65px 9%;
+  position:relative;
   overflow:hidden;
+  background:
+    radial-gradient(ellipse at 78% 45%,#51304B 0%,transparent 55%),
+    var(--bg);
 }
 
 .hero:before {
   content:"";
   position:absolute;
-  inset:18px;
-  border:1px solid rgba(198,154,85,.25);
+  inset:20px;
+  border:1px solid rgba(198,154,85,.18);
   pointer-events:none;
-}
-
-.hero:after {
-  content:"✦     ❀     ✦";
-  position:absolute;
-  top:110px;
-  left:5%;
-  color:var(--gold);
-  opacity:.25;
-  font-size:38px;
-  letter-spacing:35px;
 }
 
 .hero-content {
   position:relative;
-  z-index:3;
-  padding:45px 0;
+  z-index:2;
 }
 
 .eyebrow {
   color:var(--gold);
-  font-size:11px;
-  letter-spacing:4px;
-  margin-bottom:30px;
+  font-size:10px;
+  letter-spacing:3px;
+  margin-bottom:28px;
 }
 
-h1 {
+.hero h1 {
   font-family:'Cormorant Garamond',serif;
-  font-size:clamp(65px,8vw,112px);
-  line-height:.85;
+  font-size:clamp(62px,7vw,100px);
   font-weight:500;
-  letter-spacing:-3px;
+  line-height:.91;
+  letter-spacing:-2px;
 }
 
-h1 span {
+.hero h1 span {
   color:var(--pink);
   font-style:italic;
 }
 
-.intro {
+.hero-description {
+  max-width:480px;
+  margin-top:28px;
   color:var(--muted);
-  line-height:1.9;
   font-size:14px;
-  max-width:420px;
-  margin-top:30px;
+  line-height:1.9;
 }
 
-.cta {
-  display:inline-block;
+.hero-buttons {
+  display:flex;
+  align-items:center;
+  gap:25px;
+  margin-top:34px;
+}
+
+.primary-btn {
+  padding:15px 24px;
   border:1px solid var(--gold);
   color:var(--gold);
-  padding:16px 28px;
-  margin-top:35px;
-  font-size:11px;
+  font-size:10px;
   letter-spacing:2px;
   transition:.3s;
 }
 
-.cta:hover {
+.primary-btn:hover {
   background:var(--gold);
-  color:var(--deep);
+  color:var(--bg);
 }
 
+.secondary-btn {
+  font-size:11px;
+  color:var(--cream);
+}
+
+.secondary-btn:hover {
+  color:var(--gold);
+}
+
+/* PORTRAIT */
+
 .portrait-area {
-  position:relative;
-  z-index:2;
   display:flex;
   justify-content:center;
   align-items:center;
-  min-height:550px;
+  position:relative;
+  z-index:2;
+  min-height:520px;
 }
 
 .portrait-frame {
-  width:min(390px,90%);
-  height:520px;
-  position:relative;
-  padding:9px;
+  width:min(370px,90%);
+  height:480px;
+  padding:8px;
   border:1px solid var(--gold);
-  border-radius:190px 190px 12px 12px;
-  background:linear-gradient(145deg,#B68B4D,#3C1D37,#C69A55);
-  box-shadow:0 20px 90px rgba(0,0,0,.5);
+  border-radius:190px 190px 5px 5px;
+  background:linear-gradient(140deg,#B68B4D,#3C203B,#C69A55);
+  position:relative;
+  box-shadow:0 20px 70px rgba(0,0,0,.35);
 }
 
-.portrait-frame:before {
+.portrait-frame:after {
   content:"";
   position:absolute;
   inset:5px;
-  border:1px solid rgba(255,226,177,.55);
-  border-radius:185px 185px 8px 8px;
+  border:1px solid rgba(255,235,190,.45);
+  border-radius:185px 185px 3px 3px;
   pointer-events:none;
-  z-index:2;
 }
 
 .portrait-frame img {
@@ -178,174 +203,242 @@ h1 span {
   height:100%;
   object-fit:cover;
   object-position:center 22%;
-  border-radius:180px 180px 6px 6px;
+  border-radius:180px 180px 2px 2px;
 }
 
-.portrait-caption {
+.portrait-note {
   position:absolute;
-  bottom:28px;
-  right:-32px;
+  bottom:30px;
+  right:-28px;
   background:var(--gold);
-  color:var(--deep);
-  padding:12px 20px;
+  color:var(--bg);
+  padding:13px 18px;
   font-family:'Cormorant Garamond',serif;
-  font-size:18px;
-  z-index:4;
+  font-size:19px;
+  z-index:3;
 }
 
-.flower {
+.decor {
   position:absolute;
   color:var(--pink);
-  opacity:.75;
-  font-size:75px;
-  pointer-events:none;
+  opacity:.55;
+  font-size:55px;
 }
 
-.flower.one {top:70px;right:4%;}
-.flower.two {bottom:65px;left:43%;font-size:48px;}
-.flower.three {top:48%;left:3%;font-size:45px;}
+.decor.d1 {top:65px;right:5%;}
+.decor.d2 {bottom:65px;left:4%;}
 
-.creator {
-  padding:75px 9%;
-  background:#210F27;
-  border-top:1px solid var(--gold);
-  border-bottom:1px solid rgba(198,154,85,.4);
+/* INTRO */
+
+.intro-section {
+  padding:85px 9%;
+  background:#291630;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
 }
 
-.creator-grid {
-  display:grid;
-  grid-template-columns:1fr 1.2fr 1fr;
-  align-items:center;
-  gap:45px;
-}
-
-.label {
+.section-label {
   color:var(--gold);
+  font-size:10px;
   letter-spacing:3px;
-  font-size:11px;
-  margin-bottom:20px;
+  margin-bottom:22px;
 }
 
-.creator h2,.section-title {
+.intro-grid {
+  display:grid;
+  grid-template-columns:.8fr 1.2fr;
+  gap:70px;
+  align-items:center;
+}
+
+.intro-grid h2,
+.section-heading {
   font-family:'Cormorant Garamond',serif;
+  font-size:58px;
   font-weight:500;
-  font-size:48px;
   line-height:1;
 }
 
-.creator p {
+.intro-grid p {
+  max-width:650px;
+  font-size:15px;
+  line-height:2;
   color:var(--muted);
-  font-family:'Cormorant Garamond',serif;
-  font-size:20px;
-  line-height:1.6;
 }
 
-.mini-art {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:12px;
-}
+/* COMMON SECTIONS */
 
-.art-tile {
-  height:125px;
-  border:1px solid var(--gold);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:43px;
-  background:linear-gradient(145deg,#59304B,#2C1632);
-}
-
-section.content {
+.content-section {
   padding:100px 9%;
 }
 
-.section-title {font-size:65px;margin-bottom:22px;}
-
-.section-copy {
-  color:var(--muted);
-  line-height:1.8;
-  max-width:600px;
+.section-heading {
+  margin-bottom:20px;
 }
 
-.cards {
+.section-description {
+  max-width:600px;
+  font-size:13px;
+  line-height:1.9;
+  color:var(--muted);
+}
+
+.project-grid {
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:20px;
+  gap:22px;
   margin-top:45px;
 }
 
-.card {
-  padding:30px;
-  min-height:190px;
-  border:1px solid rgba(198,154,85,.5);
-  background:linear-gradient(145deg,#38203C,#25132B);
+.project-card {
+  min-height:220px;
+  padding:28px;
+  border:1px solid var(--line);
+  background:linear-gradient(145deg,#36203D,#24132C);
   transition:.3s;
 }
 
-.card:hover {
-  transform:translateY(-7px);
+.project-card:hover {
+  transform:translateY(-6px);
   border-color:var(--gold);
 }
 
-.card .number {
+.project-number {
   color:var(--gold);
-  font-size:12px;
+  font-size:10px;
   letter-spacing:2px;
 }
 
-.card h3 {
+.project-card h3 {
+  margin-top:42px;
   font-family:'Cormorant Garamond',serif;
   font-size:30px;
-  margin:25px 0 10px;
+  font-weight:500;
 }
 
-.card p {
+.project-card p {
+  margin-top:12px;
   font-size:12px;
   line-height:1.8;
   color:var(--muted);
 }
 
+.experience-section {
+  background:#291630;
+}
+
+.timeline {
+  margin-top:40px;
+  border-left:1px solid var(--gold);
+  padding-left:30px;
+}
+
+.timeline-item {
+  margin-bottom:35px;
+  position:relative;
+}
+
+.timeline-item:before {
+  content:"";
+  width:9px;
+  height:9px;
+  background:var(--gold);
+  position:absolute;
+  left:-35px;
+  top:5px;
+  border-radius:50%;
+}
+
+.timeline-item h3 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:28px;
+  font-weight:500;
+}
+
+.timeline-item p {
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.9;
+  margin-top:7px;
+}
+
+/* CONTACT */
+
 .contact {
+  padding:100px 20px;
   text-align:center;
-  padding:90px 20px;
-  background:#210F27;
 }
 
 .contact h2 {
   font-family:'Cormorant Garamond',serif;
-  font-size:60px;
+  font-size:clamp(42px,6vw,68px);
   font-weight:500;
+}
+
+.contact p {
+  color:var(--muted);
+  margin-top:15px;
+  font-size:13px;
 }
 
 footer {
   padding:30px;
   text-align:center;
-  border-top:1px solid rgba(198,154,85,.4);
+  border-top:1px solid var(--line);
   color:var(--gold);
   font-family:'Cormorant Garamond',serif;
-  letter-spacing:2px;
+  letter-spacing:3px;
+  font-size:22px;
+}
+
+footer small {
+  display:block;
+  margin-top:10px;
+  color:var(--muted);
+  font-family:'Manrope',sans-serif;
+  font-size:9px;
+  letter-spacing:1px;
 }
 
 @media(max-width:850px) {
-  nav {height:auto;min-height:75px;padding:18px 5%;flex-wrap:wrap;gap:15px;}
+  nav {
+    height:auto;
+    min-height:75px;
+    padding:17px 5%;
+    flex-wrap:wrap;
+    gap:15px;
+  }
+
   .logo {font-size:24px;}
-  .nav-links {gap:15px;flex-wrap:wrap;}
+
+  .nav-links {
+    gap:14px;
+    flex-wrap:wrap;
+  }
+
   .nav-links a {font-size:10px;}
-  .hero {grid-template-columns:1fr;padding:60px 8% 40px;}
-  .hero-content {padding:35px 0;}
-  h1 {font-size:clamp(57px,12vw,85px);}
-  .portrait-area {min-height:450px;margin-top:20px;}
+
+  .hero {
+    grid-template-columns:1fr;
+    padding:60px 8%;
+  }
+
+  .hero h1 {font-size:clamp(58px,12vw,85px);}
+
+  .portrait-area {min-height:470px;margin-top:25px;}
+
   .portrait-frame {height:440px;width:min(330px,85%);}
-  .creator-grid {grid-template-columns:1fr;gap:30px;}
-  .cards {grid-template-columns:1fr;}
-  .section-title {font-size:48px;}
+
+  .intro-grid {grid-template-columns:1fr;gap:25px;}
+
+  .project-grid {grid-template-columns:1fr;}
+
+  .section-heading,.intro-grid h2 {font-size:47px;}
 }
 
 @media(max-width:420px) {
-  .nav-links {gap:10px;}
-  .portrait-caption {right:-12px;}
-  .hero:before {inset:8px;}
+  .hero-buttons {flex-wrap:wrap;}
+  .portrait-note {right:-10px;}
 }
 </style>
 </head>
@@ -353,7 +446,8 @@ footer {
 <body>
 
 <nav>
-  <a class="logo" href="#home"><span>✦</span>SANIKAVERSE</a>
+  <a href="#home" class="logo"><span>✦</span>SANIKAVERSE</a>
+
   <div class="nav-links">
     <a href="#home">Home</a>
     <a href="#about">About</a>
@@ -365,130 +459,209 @@ footer {
 
 <main>
 
-<div class="hero" id="home">
-  <div class="flower one">❀</div>
-  <div class="flower two">✿</div>
-  <div class="flower three">❋</div>
+<section class="hero" id="home">
 
- 
-<div class="eyebrow">CREATIVE DESIGN • BRAND COMMUNICATION • MARKETING</div>
+  <div class="decor d1">✿</div>
+  <div class="decor d2">✧</div>
 
-<h1>
-  DESIGNING<br>
-  IDEAS.<br>
-  <span>CREATING IMPACT.</span>
-</h1>
+  <div class="hero-content">
 
-<p class="intro">
-  I'm Sanika Porwal — a creative designer and
-  digital marketing professional specialising in
-  visual communication, brand development,
-  creative campaigns and AI-powered filmmaking.
-</p>
+    <div class="eyebrow">
+      CREATIVE DESIGN · BRAND COMMUNICATION · MARKETING
+    </div>
 
-<a href="#projects" class="cta">EXPLORE MY WORK →</a>
+    <h1>
+      DESIGNING<br>
+      IDEAS.<br>
+      <span>CREATING IMPACT.</span>
+    </h1>
 
-
-    <p>
-      I'm Sanika Porwal — a graphic designer,
-      digital marketer and AI filmmaker exploring
-      the endless possibilities where Indian culture
-      meets modern creativity.
+    <p class="hero-description">
+      I'm Sanika Porwal — a creative designer and
+      digital marketing professional specialising in
+      visual communication, brand development,
+      creative campaigns and AI-powered filmmaking.
     </p>
 
-    <div class="mini-art">
-      <div class="art-tile">❀</div>
-      <div class="art-tile">✺</div>
-      <div class="art-tile">♛</div>
-      <div class="art-tile">✦</div>
+    <div class="hero-buttons">
+      <a href="#projects" class="primary-btn">
+        EXPLORE MY WORK →
+      </a>
+
+      <a href="#about" class="secondary-btn">
+        MORE ABOUT ME ↗
+      </a>
+    </div>
+
+  </div>
+
+  <div class="portrait-area">
+    <div class="portrait-frame">
+
+      <img
+        src="./sanika-hero-original.jpg"
+        alt="Portrait of Sanika Porwal"
+        onerror="this.style.display='none';this.parentElement.style.background='#432B48';this.parentElement.insertAdjacentHTML('beforeend','<p style=&quot;padding:40px;text-align:center;color:#F5EBDD&quot;>Portrait not found.<br>Check the image filename in GitHub.</p>');"
+      >
+
+    </div>
+
+    <div class="portrait-note">
+      Sanika Porwal · Creative Portfolio
     </div>
   </div>
-</div>
 
-<section class="content" id="projects">
-  <div class="label">02 — SELECTED CREATIONS</div>
-  <h2 class="section-title">WORLDS I'VE CREATED.</h2>
-  <p class="section-copy">
-    Stories, identities and experiences built through
-    imagination, culture and technology.
+</section>
+
+<section class="intro-section" id="about">
+
+  <div class="section-label">01 — ABOUT ME</div>
+
+  <div class="intro-grid">
+
+    <h2>THOUGHTFUL<br>DESIGN.<br>CREATIVE VISION.</h2>
+
+    <p>
+      I work at the intersection of design, marketing
+      and storytelling. My approach combines visual
+      thinking, strategic communication and emerging
+      creative technologies to develop work that
+      connects with people and builds meaningful brands.
+    </p>
+
+  </div>
+
+</section>
+
+<section class="content-section" id="projects">
+
+  <div class="section-label">02 — SELECTED WORK</div>
+
+  <h2 class="section-heading">PROJECTS & CREATIONS.</h2>
+
+  <p class="section-description">
+    A selection of creative projects across visual
+    communication, branding, campaigns and filmmaking.
   </p>
 
-  <div class="cards">
-    <div class="card">
-      <div class="number">01 / AI FILM</div>
+  <div class="project-grid">
+
+    <article class="project-card">
+      <div class="project-number">01 / AI FILMMAKING</div>
       <h3>Velu Nachiyar</h3>
-      <p>Indian history brought to life through AI filmmaking and animation.</p>
-    </div>
-    <div class="card">
-      <div class="number">02 / CAMPAIGN</div>
+      <p>Historical storytelling through AI filmmaking and animation.</p>
+    </article>
+
+    <article class="project-card">
+      <div class="project-number">02 / CAMPAIGN DESIGN</div>
       <h3>Incredible India</h3>
-      <p>Visual storytelling inspired by India's cultural beauty.</p>
-    </div>
-    <div class="card">
-      <div class="number">03 / BRAND STORY</div>
+      <p>Tourism-focused visual storytelling and campaign development.</p>
+    </article>
+
+    <article class="project-card">
+      <div class="project-number">03 / CREATIVE CAMPAIGN</div>
       <h3>Bhilwara</h3>
-      <p>A creative exploration of Rajasthan's culture and heritage.</p>
-    </div>
+      <p>Destination branding and cultural tourism storytelling.</p>
+    </article>
+
+    <article class="project-card">
+      <div class="project-number">04 / BRAND COMMUNICATION</div>
+      <h3>Rejuva Aesthetica</h3>
+      <p>Digital marketing, social media and brand communication.</p>
+    </article>
+
+    <article class="project-card">
+      <div class="project-number">05 / VISUAL IDENTITY</div>
+      <h3>Brand Design</h3>
+      <p>Identity systems, graphic design and creative direction.</p>
+    </article>
+
+    <article class="project-card">
+      <div class="project-number">06 / CREATIVE TECHNOLOGY</div>
+      <h3>AI Experiments</h3>
+      <p>Exploring generative tools for visual concepts and storytelling.</p>
+    </article>
+
   </div>
+
 </section>
 
-<section class="content" id="experience">
-  <div class="label">03 — MY JOURNEY</div>
-  <h2 class="section-title">EXPERIENCE & EXPRESSION.</h2>
-  <div class="cards">
-    <div class="card">
-      <div class="number">01</div>
+<section class="content-section experience-section" id="experience">
+
+  <div class="section-label">03 — PROFESSIONAL JOURNEY</div>
+
+  <h2 class="section-heading">EXPERIENCE.</h2>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
       <h3>Marketing Head</h3>
-      <p>Rejuva Aesthetica · Ahmedabad</p>
+      <p>Rejuva Aesthetica · Ahmedabad<br>Marketing strategy, brand communication and digital campaigns.</p>
     </div>
-    <div class="card">
-      <div class="number">02</div>
-      <h3>Freelance Designer</h3>
-      <p>Independent graphic design and creative projects.</p>
+
+    <div class="timeline-item">
+      <h3>Freelance Graphic Designer</h3>
+      <p>Independent creative practice<br>Visual identities, marketing creatives and communication design.</p>
     </div>
-    <div class="card">
-      <div class="number">03</div>
-      <h3>AI Filmmaking</h3>
-      <p>Exploring animation, cinematic storytelling and emerging tools.</p>
+
+    <div class="timeline-item">
+      <h3>Creative & AI Filmmaking Projects</h3>
+      <p>Independent projects and collaborations<br>Animation, visual storytelling and AI-assisted production.</p>
     </div>
+
   </div>
+
 </section>
 
-<section class="content" id="achievements">
-  <div class="label">04 — MILESTONES</div>
-  <h2 class="section-title">MOMENTS THAT MATTER.</h2>
-  <div class="cards">
-    <div class="card">
-      <div class="number">RECOGNITION</div>
-      <h3>1st Place</h3>
-      <p>Pan Gujarat Creative Excellence Competition.</p>
-    </div>
-    <div class="card">
-      <div class="number">CERTIFICATION</div>
+<section class="content-section" id="achievements">
+
+  <div class="section-label">04 — RECOGNITION & LEARNING</div>
+
+  <h2 class="section-heading">MILESTONES.</h2>
+
+  <div class="project-grid">
+
+    <article class="project-card">
+      <div class="project-number">COMPETITION</div>
+      <h3>First Place</h3>
+      <p>Pan-Gujarat Creative Excellence Competition.</p>
+    </article>
+
+    <article class="project-card">
+      <div class="project-number">CERTIFICATION</div>
       <h3>Digital Marketing</h3>
       <p>ASDM Ahmedabad.</p>
-    </div>
-    <div class="card">
-      <div class="number">EDUCATION</div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-number">TRAINING</div>
       <h3>Graphic Design</h3>
       <p>Arena Animation.</p>
-    </div>
+    </article>
+
   </div>
+
 </section>
 
-<div class="contact">
-  <div class="label">LET'S CREATE SOMETHING MEANINGFUL</div>
-  <h2>Every idea has a universe.</h2>
-  <a class="cta" href="mailto:hello@sanikaverse.com">LET'S CONNECT →</a>
-</div>
+<section class="contact">
+
+  <div class="section-label">HAVE A PROJECT IN MIND?</div>
+
+  <h2>Let's create something meaningful.</h2>
+
+  <p>Open to creative collaborations and opportunities.</p>
+
+  <a href="mailto:YOUR-EMAIL-HERE" class="primary-btn" style="display:inline-block;margin-top:30px;">
+    GET IN TOUCH →
+  </a>
+
+</section>
 
 </main>
 
 <footer>
   ✦ SANIKAVERSE ✦
-  <p style="font-family:Manrope;font-size:10px;margin-top:12px;letter-spacing:1px;">
-    AN UNIVERSE OF CREATIVITY, ROOTED IN ART AND IMAGINATION.
-  </p>
+  <small>SANIKA PORWAL · CREATIVE DESIGN & MARKETING</small>
 </footer>
 
 </body>
