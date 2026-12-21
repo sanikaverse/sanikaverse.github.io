@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SANIKAVERSE | Creative Universe</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior:smooth; }
+
+body {
+  background:#29152F;
+  color:#F5E8D7;
+  font-family:'Manrope',sans-serif;
+}
+
+nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 7%;
+  border-bottom:1px solid #73533f;
+  position:sticky;
+  top:0;
+  background:#29152F;
+  z-index:10;
+}
+
+.logo {
+  font-family:'Cormorant Garamond',serif;
+  font-size:28px;
+  color:#D6AD70;
+  letter-spacing:2px;
+}
+
+nav a {
+  color:#F5E8D7;
+  text-decoration:none;
+  font-size:13px;
+  margin-left:22px;
+}
+
+nav a:hover { color:#E9B9B6; }
+
+.hero {
+  min-height:85vh;
+  display:flex;
+  align-items:center;
+  padding:70px 10%;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero-content { max-width:750px; z-index:1; }
+
+.eyebrow {
+  color:#D6AD70;
+  letter-spacing:4px;
+  font-size:12px;
+  margin-bottom:25px;
+}
+
+h1 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(65px,9vw,115px);
+  line-height:.88;
+  font-weight:500;
+}
+
+h1 span { color:#E9B9B6; font-style:italic; }
+
+.hero p {
+  margin-top:30px;
+  color:#D9C7C5;
+  max-width:450px;
+  line-height:1.9;
+}
+
+.btn {
+  display:inline-block;
+  margin-top:35px;
+  padding:15px 28px;
+  background:#B58A48;
+  color:#29152F;
+  text-decoration:none;
+  font-size:12px;
+  letter-spacing:1px;
+  border-radius:30px;
+}
+
+.btn:hover { background:#E9B9B6; }
+
+section { padding:100px 10%; }
+
+.light {
+  background:#F5E8D7;
+  color:#29152F;
+}
+
+.section-label {
+  color:#B58A48;
+  letter-spacing:3px;
+  font-size:11px;
+  margin-bottom:20px;
+}
+
+h2 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:65px;
+  font-weight:500;
+  margin-bottom:25px;
+}
+
+.description {
+  line-height:1.9;
+  max-width:650px;
+  color:#cbb9c8;
+}
+
+.light .description { color:#65565d; }
+
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:22px;
+  margin-top:40px;
+}
+
+.card {
+  border:1px solid #85664d;
+  padding:30px;
+  min-height:180px;
+  transition:.3s;
+}
+
+.card:hover {
+  transform:translateY(-7px);
+  border-color:#D6AD70;
+}
+
+.card h3 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:29px;
+  margin-bottom:12px;
+}
+
+.card p {
+  font-size:13px;
+  line-height:1.8;
+  color:#cbb9c8;
+}
+
+.light .card p { color:#65565d; }
+
+footer {
+  padding:45px 10%;
+  text-align:center;
+  border-top:1px solid #73533f;
+  color:#D6AD70;
+  font-family:'Cormorant Garamond',serif;
+  font-size:24px;
+}
+
+@media(max-width:700px) {
+  nav { flex-wrap:wrap; gap:15px; }
+  nav div:last-child { display:flex; flex-wrap:wrap; gap:12px; }
+  nav a { margin:0; font-size:11px; }
+  .hero { min-height:75vh; padding:65px 7%; }
+  section { padding:75px 7%; }
+  h2 { font-size:48px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">✦ SANIKAVERSE</div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#achievements">Achievements</a>
+  </div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">WELCOME TO MY CREATIVE UNIVERSE</div>
+    <h1>CREATING<br>BEYOND<br><span>IMAGINATION.</span></h1>
+    <p>A creative universe of design, storytelling, technology and imagination.</p>
+    <a class="btn" href="#projects">EXPLORE MY WORK →</a>
+  </div>
+</section>
+
+<section class="light" id="about">
+  <div class="section-label">01 — THE CREATOR</div>
+  <h2>A MIND FULL<br>OF IDEAS.</h2>
+  <p class="description">
+    I'm Sanika Porwal — a graphic designer, digital marketer
+    and AI filmmaker exploring the endless possibilities
+    where Indian culture meets contemporary creativity.
+  </p>
+</section>
+
+<section id="projects">
+  <div class="section-label">02 — SELECTED CREATIONS</div>
+  <h2>MY WORK. MY WORLDS.</h2>
+  <p class="description">Every project is a new universe waiting to be explored.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Velu Nachiyar</h3>
+      <p>AI Historical Film · Animation</p>
+    </div>
+    <div class="card">
+      <h3>Incredible India</h3>
+      <p>Tourism Campaign · Visual Storytelling</p>
+    </div>
+    <div class="card">
+      <h3>Bhilwara</h3>
+      <p>Cultural Tourism · Creative Campaign</p>
+    </div>
+    <div class="card">
+      <h3>Rejuva Aesthetica</h3>
+      <p>Branding · Digital Marketing</p>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="experience">
+  <div class="section-label">03 — MY JOURNEY</div>
+  <h2>WHERE IDEAS<br>MEET EXPERIENCE.</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Marketing Head</h3>
+      <p>Rejuva Aesthetica · Ahmedabad</p>
+    </div>
+    <div class="card">
+      <h3>Freelance Designer</h3>
+      <p>Independent Graphic Design & Creative Work</p>
+    </div>
+    <div class="card">
+      <h3>Creative Collaborations</h3>
+      <p>AI Art · Animation · Digital Campaigns</p>
+    </div>
+  </div>
+</section>
+
+<section id="achievements">
+  <div class="section-label">04 — MILESTONES</div>
+  <h2>MOMENTS THAT MATTER.</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>1st Place</h3>
+      <p>Pan Gujarat Creative Excellence Competition</p>
+    </div>
+    <div class="card">
+      <h3>Digital Marketing</h3>
+      <p>ASDM Ahmedabad · Certification</p>
+    </div>
+    <div class="card">
+      <h3>Graphic Design</h3>
+      <p>Arena Animation · Training</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  SANIKAVERSE ✦
+  <p style="font-size:13px;margin-top:12px;">
+    An universe of creativity, rooted in art and imagination.
+  </p>
+</footer>
+
+</body>
+</html>
